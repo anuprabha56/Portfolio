@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anuprabha | Web Designer & Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <h1 class="logo">ShaanuzTech</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+    
+    <!-- Social media links with logos - INLINE -->
+    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-icon-link">
+      <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+        <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path>
+      </svg>
+    </a>
+    <a href="https://github.com" target="_blank" aria-label="GitHub" class="social-icon-link">
+      <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+        <path d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.115 2.5.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"></path>
+      </svg>
+    </a>
+  </nav>
+</header>
+
+<style>
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #f8f9fa;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+  display: inline-flex;
+  align-items: center;
+}
+
+nav a:hover {
+  color: #0077b5;
+}
+
+.social-icon {
+  fill: #333;
+  transition: fill 0.3s;
+}
+
+.social-icon-link:hover .social-icon {
+  fill: #0077b5;
+}
+
+.social-icon-link[aria-label="GitHub"]:hover .social-icon {
+  fill: #333;
+}
+</style>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <h1>I Design & Develop <span>Modern Websites</span></h2>
+  <p>Helping international clients build fast, professional & user-friendly websites.</p>
+  
+  <div class="hero-actions">
+    <a href="#contact" class="btn primary">Hire Me</a>
+    <a href="Anu Resume.pdf" download="Anu_M_FullStack_Developer.pdf" class="btn outline">
+      Download Resume
+    </a>
+  </div>
+</section>
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <h2>About Me</h2>
+
+  <div class="about-container">
+    <!-- LEFT CONTENT -->
+    <div class="about-content">
+      <p>
+        I’m <strong>Anuprabha</strong>, a Web Designer & Developer specializing in building
+        modern, reliable, and visually refined websites for businesses and individuals
+        across the globe.
+      </p>
+
+      <p>
+        My work spans everything from high-impact landing pages and professional business
+        websites to fully customized web applications. I focus on combining clean UI,
+        thoughtful UX, and efficient code.
+      </p>
+
+      <p>
+        I work remotely with international clients, ensuring transparent communication,
+        structured workflows, and on-time delivery.
+      </p>
+
+      <div class="about-tags">
+        <span>UI / UX</span>
+        <span>Web & App Design</span>
+        <span>Development</span>
+        <span>Remote Works</span>
+        
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="about-image">
+      <img src="anu.png" alt="Anuprabha">
+    </div>
+  </div>
+</section>
+
+
+<br>
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <h2>My Services</h2>
+  <div class="service-box">
+    <div class="card">
+      <h3>UI / UX Design</h3>
+      <p>Clean, conversion-focused designs for global businesses.</p>
+    </div>
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Optimized HTML, CSS, JavaScript & modern tools.</p>
+    </div>
+    <div class="card">
+      <h3>Responsive Design</h3>
+      <p>Perfect experience on mobile, tablet & desktop.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= WHY ME ================= -->
+<section class="why-choose" id="why">
+  <h2>Why Clients Choose Me</h2>
+  <p class="why-sub">
+    Clients don’t just hire me for a website, they choose clarity, reliability, and results.
+  </p>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <span>🌍</span>
+      <h3>Global Client Experience</h3>
+      <p>
+        I work comfortably with international clients, time zones, and expectations 
+        ensuring smooth communication and professional delivery.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <span>⚡</span>
+      <h3>Fast & Structured Delivery</h3>
+      <p>
+        Clear timelines, organized workflow, and on time delivery 
+        no confusion, no delays.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <span>🎯</span>
+      <h3>Business-Focused Design</h3>
+      <p>
+        Every design decision is made to attract users, build trust,
+        and convert visitors into clients.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <span>🧩</span>
+      <h3>End-to-End Solution</h3>
+      <p>
+        From idea → design → development → launch,
+        I handle everything so you don’t need multiple freelancers.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <span>🤝</span>
+      <h3>Transparent Communication</h3>
+      <p>
+        You’ll always know what’s happening 
+        clear updates, honest feedback, and no hidden surprises.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <span>🔧</span>
+      <h3>Long-Term Support</h3>
+      <p>
+        Even after delivery, I stay available for updates,
+        improvements, and future scaling.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PORTFOLIO ================= -->
+<!-- ================= PROJECTS ================= -->
+<section class="portfolio" id="portfolio">
+  <h2>Types of Websites I Build</h2>
+  <p class="portfolio-desc">
+    I design and develop websites for different industries and business needs.
+  </p>
+
+  <div class="projects">
+
+    <div class="project">Business Websites</div>
+    <div class="project">Portfolio Websites</div>
+    <div class="project">E-commerce Stores</div>
+    <div class="project">Landing Pages</div>
+
+    <div class="project">Blog & Content Websites</div>
+    <div class="project">Educational Websites</div>
+    <div class="project">Corporate Websites</div>
+    <div class="project">Personal Branding Sites</div>
+
+    <div class="project">Web Applications</div>
+    <div class="project">Admin Dashboards</div>
+    <div class="project">Startup MVP Websites</div>
+    <div class="project">Custom UI Designs</div>
+    <div class="project">SaaS Product Websites</div>
+    <div class="project">Booking & Appointment Websites</div>
+    <div class="project">Community & Membership Platforms</div>
+
+  </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <h2>Let’s Work Together</h2>
+  <p class="contact-sub">
+    Have a project in mind or need a professional website?  
+    Fill out the form below and I’ll get back to you shortly.
+  </p>
+
+  <form id="contact-form">
+    <div class="form-group">
+      <input type="text" name="name" placeholder="Your Name" required>
+    </div>
+
+    <div class="form-group">
+      <input type="email" name="email" placeholder="Your Email" required>
+    </div>
+
+    <div class="form-group">
+      <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="status"></p>
+
+  <p class="direct-mail">
+    Prefer email? Reach me at  
+    <a href="mailto:anuprabha562005@gmail.com">anuprabha562005@gmail.com</a>
+  </p>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2025 Anuprabha | Web Designer & Developer</p>
+</footer>
+
+<!-- ================= AI ASSISTANT ================= -->
+
+<!-- AI Chat -->
+ <div id="chatbot" class="chatbot hidden">
+    <div id="chatbot-header">💬 Chat with Anu's AI</div>
+
+    <div id="chatbot-body">
+      <div class="bot-msg">Hi! 👋 I'm Anu's AI, an aspiring Full Stack Developer. How can I help you today?</div>
+    </div>
+
+    <div id="chatbot-input">
+      <input type="text" id="userInput" placeholder="Type your message...">
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <button id="chatbot-toggle">💬</button>
+
+
+
+<!-- ================= EMAILJS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("YOUR_PUBLIC_KEY"); 
+  })();
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
